@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "weather-server": {
+      "command": "conda",
+      "args": [
+        "run", "-n", "weather-mcp", "python",
+        "/home/sb1a.sparebank1.no/kks0021/Documents/repos/kris-weather/weather_server.py"
+      ]
+    }
+  }
+}
